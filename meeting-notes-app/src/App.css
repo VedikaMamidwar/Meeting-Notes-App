@@ -1,0 +1,92 @@
+.app-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.app-container h1 {
+  text-align: center;
+  color: #2563eb;
+}
+
+.app-container>p {
+  text-align: center;
+  color: #666;
+}
+
+.meeting-form,
+.meeting-list {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.meeting-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.meeting-form input,
+.meeting-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.meeting-form button,
+.delete-btn {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.meeting-form button {
+  background: #2563eb;
+}
+
+.meeting-card {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.meeting-date {
+  color: #64748b;
+}
+
+.meeting-notes {
+  white-space: pre-wrap;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+
+
+
+.search-container {
+  margin-top: 30px;
+}
+
+.search-container input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-container input:focus {
+  border-color: #2563eb;
+}
